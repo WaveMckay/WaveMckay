@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hey all, I'm WaveMckay 👋
 
-<!--
-**WaveMckay/WaveMckay** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Freelance developer · Working on open source
 
-Here are some ideas to get you started:
+Making bits behave.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Spoken languages:** Learning Korean & Estonian
+
+**Tech I use:** Rust, Swift, TypeScript, React & Node.js, Dart, JavaScript & Node.js, Go & PostgreSQL
+
+**Who am I:** Freelance developer · Python & SQL.
+
+**When I'm not coding:** Never far from drums. Weekends are for side projects and long walks.
